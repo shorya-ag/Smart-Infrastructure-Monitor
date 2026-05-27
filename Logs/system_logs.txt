@@ -106,3 +106,489 @@ CPU Usage: 3.9%
 Memory Usage: 85.0%
 
 HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 20.9%
+Memory Usage: 89.1%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 17.7%
+Memory Usage: 89.9%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 25.9%
+Memory Usage: 90.1%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 16.2%
+Memory Usage: 89.9%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 17.5%
+Memory Usage: 91.6%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 14.7%
+Memory Usage: 91.7%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 3.5%
+Memory Usage: 91.7%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 20.4%
+Memory Usage: 92.3%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 47.0%
+Memory Usage: 91.7%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 30.4%
+Memory Usage: 93.2%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 29.0%
+Memory Usage: 92.1%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 5.2%
+Memory Usage: 90.5%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 28.3%
+Memory Usage: 89.8%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 5.6%
+Memory Usage: 85.9%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 8.3%
+Memory Usage: 87.2%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 8.4%
+Memory Usage: 84.1%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 19.8%
+Memory Usage: 85.5%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 7.2%
+Memory Usage: 85.3%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 42.3%
+Memory Usage: 85.1%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 11.8%
+Memory Usage: 85.7%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 26.0%
+Memory Usage: 86.5%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 62.3%
+Memory Usage: 88.2%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 34.6%
+Memory Usage: 86.4%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 35.1%
+Memory Usage: 89.6%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 34.4%
+Memory Usage: 91.7%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 15.8%
+Memory Usage: 93.8%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 16.5%
+Memory Usage: 93.5%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 3.9%
+Memory Usage: 93.1%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 4.8%
+Memory Usage: 93.9%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 38.8%
+Memory Usage: 92.7%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 46.0%
+Memory Usage: 92.7%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 7.2%
+Memory Usage: 92.1%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 11.7%
+Memory Usage: 92.0%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 11.1%
+Memory Usage: 89.8%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 3.1%
+Memory Usage: 90.0%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 3.3%
+Memory Usage: 90.0%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 0.6%
+Memory Usage: 89.7%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 1.4%
+Memory Usage: 89.9%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 1.8%
+Memory Usage: 90.0%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 13.2%
+Memory Usage: 90.0%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 14.3%
+Memory Usage: 91.1%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 3.5%
+Memory Usage: 92.0%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 0.4%
+Memory Usage: 92.3%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 1.9%
+Memory Usage: 92.6%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 2.3%
+Memory Usage: 92.8%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 4.8%
+Memory Usage: 93.4%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 13.2%
+Memory Usage: 93.4%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 11.5%
+Memory Usage: 93.5%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 26.8%
+Memory Usage: 95.5%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 10.8%
+Memory Usage: 93.4%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 7.4%
+Memory Usage: 93.6%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 5.7%
+Memory Usage: 93.7%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 34.0%
+Memory Usage: 93.4%
+
+HIGH MEMORY USAGE
+
+==========================
+SMART INFRA MONITOR
+==========================
+
+CPU Usage: 12.6%
+Memory Usage: 92.5%
+
+HIGH MEMORY USAGE
